@@ -1,0 +1,6 @@
+com\example\logging\controller\UserController$UserRequest.class
+com\example\logging\controller\UserController.class
+com\example\logging\aspect\LoggingAspect.class
+com\example\logging\service\UserService.class
+com\example\logging\LoggingApplication.class
+com\example\logging\config\LoggingConfig.class

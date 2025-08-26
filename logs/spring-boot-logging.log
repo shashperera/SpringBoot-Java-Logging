@@ -1,0 +1,46 @@
+2025-08-25 14:55:22.817 [main] INFO  com.example.logging.LoggingApplication - Starting LoggingApplication using Java 21.0.6 with PID 26312 (C:\Users\Z011983\Downloads\TechGraduateProgram\My Coding Projects\spring-boot-logging-demo\target\classes started by Z011983 in C:\Users\Z011983\Downloads\TechGraduateProgram\My Coding Projects\spring-boot-logging-demo)
+2025-08-25 14:55:22.818 [main] DEBUG com.example.logging.LoggingApplication - Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-08-25 14:55:22.819 [main] INFO  com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-25 14:55:23.900 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-08-25 14:55:23.908 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-25 14:55:23.910 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-25 14:55:23.910 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-08-25 14:55:24.036 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-25 14:55:24.037 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1179 ms
+2025-08-25 14:55:24.124 [main] INFO  com.example.logging.config.LoggingConfig - Configuring request logging filter
+2025-08-25 14:55:24.162 [main] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Filter 'requestLoggingFilter' configured for use
+2025-08-25 14:55:24.655 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver - Exposing 3 endpoint(s) beneath base path '/actuator'
+2025-08-25 14:55:24.692 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-25 14:55:24.736 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-25 14:55:24.745 [main] INFO  com.example.logging.LoggingApplication - Started LoggingApplication in 2.432 seconds (process running for 2.845)
+2025-08-25 14:55:24.822 [main] INFO  com.example.logging.LoggingApplication - Spring Boot Application is ready and running!
+2025-08-25 14:55:24.822 [main] DEBUG com.example.logging.LoggingApplication - This is a debug message - may not appear depending on log level
+2025-08-25 14:55:24.822 [main] WARN  com.example.logging.LoggingApplication - This is a warning message
+2025-08-25 14:55:24.822 [main] ERROR com.example.logging.LoggingApplication - This is an error message for demonstration
+2025-08-25 14:55:31.180 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-25 14:55:31.180 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-25 14:55:31.182 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-25 14:55:31.199 [http-nio-8080-exec-1] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [GET /actuator/health, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:31.298 [http-nio-8080-exec-1] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: GET /actuator/health, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:36.384 [http-nio-8080-exec-2] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [GET /api/users/johncurl, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:36.391 [http-nio-8080-exec-2] INFO  com.example.logging.aspect.LoggingAspect - Controller method started: UserController.getUser
+2025-08-25 14:55:36.393 [http-nio-8080-exec-2] INFO  com.example.logging.controller.UserController - Processing GET request for userId=johncurl, requestId=916ca26e-047e-4b0f-a38a-4f1c712c9af8
+2025-08-25 14:55:36.497 [http-nio-8080-exec-2] INFO  com.example.logging.controller.UserController - Successfully retrieved user: userId=johncurl, requestId=916ca26e-047e-4b0f-a38a-4f1c712c9af8
+2025-08-25 14:55:36.497 [http-nio-8080-exec-2] INFO  com.example.logging.aspect.LoggingAspect - Controller method completed: UserController.getUser, execution time: 105ms
+2025-08-25 14:55:36.500 [http-nio-8080-exec-2] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: GET /api/users/johncurl, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:36.501 [http-nio-8080-exec-2] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [GET /api/users/invalid, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:36.502 [http-nio-8080-exec-2] INFO  com.example.logging.aspect.LoggingAspect - Controller method started: UserController.getUser
+2025-08-25 14:55:36.503 [http-nio-8080-exec-2] INFO  com.example.logging.controller.UserController - Processing GET request for userId=invalid, requestId=3bd312fb-0a70-49ed-ac9a-435f962086ed
+2025-08-25 14:55:36.608 [http-nio-8080-exec-2] WARN  com.example.logging.controller.UserController - Invalid userId provided: userId=invalid, requestId=3bd312fb-0a70-49ed-ac9a-435f962086ed
+2025-08-25 14:55:36.608 [http-nio-8080-exec-2] INFO  com.example.logging.aspect.LoggingAspect - Controller method completed: UserController.getUser, execution time: 106ms
+2025-08-25 14:55:36.609 [http-nio-8080-exec-2] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: GET /api/users/invalid, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:47.535 [http-nio-8080-exec-3] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [POST /api/users, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:55:47.557 [http-nio-8080-exec-3] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character (''' (code 39)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2025-08-25 14:55:47.557 [http-nio-8080-exec-3] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: POST /api/users, client=0:0:0:0:0:0:0:1, payload='{name:John Doe,email:john@example.com}']
+2025-08-25 14:58:45.678 [http-nio-8080-exec-4] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [POST /api/users, client=0:0:0:0:0:0:0:1]
+2025-08-25 14:58:45.680 [http-nio-8080-exec-4] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unexpected character (''' (code 39)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2025-08-25 14:58:45.680 [http-nio-8080-exec-4] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: POST /api/users, client=0:0:0:0:0:0:0:1, payload='{name:John Doe,email:john@example.com}']
+2025-08-25 15:00:26.075 [http-nio-8080-exec-5] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [GET /actuator/loggerscurl, client=0:0:0:0:0:0:0:1]
+2025-08-25 15:00:26.081 [http-nio-8080-exec-5] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: GET /actuator/loggerscurl, client=0:0:0:0:0:0:0:1]
+2025-08-25 15:00:26.084 [http-nio-8080-exec-6] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - Before request [GET /actuator/loggers/com.example.logging, client=0:0:0:0:0:0:0:1]
+2025-08-25 15:00:26.100 [http-nio-8080-exec-6] DEBUG o.s.web.filter.CommonsRequestLoggingFilter - REQUEST DATA: GET /actuator/loggers/com.example.logging, client=0:0:0:0:0:0:0:1]
